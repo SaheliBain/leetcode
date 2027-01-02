@@ -1,2 +1,11 @@
 # Write your MySQL query statement below
-Select user_id, concat(upper(substring(name,1,1)),lower(substring(name,2)))as name from Users order by user_id ;
+# Write your MySQL query statement below
+
+SELECT
+    user_id,
+    CONCAT(
+        UPPER(LEFT(name, 1)),
+        LOWER(SUBSTRING(name, 2))
+    ) AS name
+FROM Users
+ORDER BY user_id ASC;
