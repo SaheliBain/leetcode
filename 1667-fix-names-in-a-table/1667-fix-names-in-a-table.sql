@@ -4,7 +4,7 @@
 SELECT
     user_id,
     CONCAT(
-        UPPER(LEFT(name, 1)),
+        UPPER(substring(name, 1,1)),
         LOWER(SUBSTRING(name, 2))
     ) AS name
 FROM Users
